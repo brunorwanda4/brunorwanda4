@@ -40,7 +40,7 @@ I design and build full-stack web applications and cross-platform desktop system
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=rust,typescript,javascript,python,html,css,tailwind,bootstrap,php,dart,git" /><br/>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tauri,nodejs,express,prisma,postgresql,mongodb,docker,vue,flutter,figma,vscode,postman,github" /><br/>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,tauri,nodejs,nestjs,prisma,postgresql,mongodb,docker,vue,flutter,figma,vscode,postman,github" /><br/>
 </div>
 
 ---
