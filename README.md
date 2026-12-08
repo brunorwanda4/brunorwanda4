@@ -39,8 +39,8 @@ I design and build full-stack web applications and cross-platform desktop system
 ## Technical Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=rust,typescript,javascript,python,html,css,tailwind,bootstrap,php,dart,git" /><br/>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tauri,nodejs,nestjs,prisma,postgresql,mongodb,docker,vue,flutter,figma,vscode,postman,github" /><br/>
+  <img src="https://skillicons.dev/icons?i=rust,go,typescript,javascript,python,php,c,cs,kotlin,java,dart" /><br/>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,tauri,bun,nestjs,postgresql,mongodb,docker,spring,flutter,figma,vscode,postman,github,git" /><br/>
 <img src="https://skillicons.dev/icons?i=ps,ai,pr,ae" />
   <img src="https://cdn.simpleicons.org/davinciresolve/233A51" height="48" alt="DaVinci Resolve Studio" /><br/>
 </div>
